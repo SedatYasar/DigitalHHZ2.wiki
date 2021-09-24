@@ -59,9 +59,20 @@ Libraries
 * [json](https://docs.python.org/3/library/json.html) Implements functions to create json strings as payload for the MQTT messages.
 * [time ](https://docs.python.org/3/library/time.html) for formatted time and date strings.
 * [datetime](https://docs.python.org/3/library/time.html) for formatted time and date strings.
-* [socket](https://docs.python.org/3/library/socket.html) for updating the IP address. 
+* [socket](https://docs.python.org/3/library/socket.html) for publishing it's IP address. 
 
+Firmware
 
+After the registers have been initialized, the values ​​are stored in a buffer. Here are values ​​like
+temperature sensors
+humidity sensors
+air pressure sensors
+lighting sensors
+thermal infrared sensors and then transmitted to the broker via the MQTT.
+
+Topics= "DHHZ/roomnumber/place/deviceid"
+
+Payload= {"deviceid": "PIZEROxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": C", "value": 23.4}
 
 
 
